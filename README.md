@@ -38,7 +38,7 @@ Nonprofit, open access, Bayview/Hunters Point. If you're in the Bay Area and wan
 
 ### The Business of Being an Artist - GAS 2026 Presentation
 
-**Files:** `Business_Of_Being_An_Artist_Presentation.html`, `index.html`
+**Files:** `Business_Of_Being_An_Artist_Presentation.html`
 
 A full slide presentation built for the Glass Art Society 2026 conference.
 
@@ -120,7 +120,6 @@ Technical references used in the notes:
 GlassART/
 |-- Artist_Budget_Pricing_Tool.xlsx
 |-- Business_Of_Being_An_Artist_Presentation.html
-|-- index.html
 |-- README.md
 `-- docs/
     |-- README.md
