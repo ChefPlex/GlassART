@@ -132,6 +132,6 @@ The goal is not to make this table pretty. The goal is to save the next person f
 
 ## References
 
-- Bullseye Glass, "Compatibility of Glasses": https://www.bullseyeglass.com/wp-content/uploads/2023/02/technotes_03.pdf
+- Bullseye Glass, "Compatibility of Glasses": https://www.bullseyeglass.com/technotes-3-compatibility-of-glass/
 - ArtGlass SF glassblowing info: https://artglasssf.com/glassblowing/
 - Public Glass classes: https://www.publicglass.org/classes

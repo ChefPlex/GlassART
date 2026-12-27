@@ -38,4 +38,4 @@ Studio policy beats this repo. Manufacturer instructions beat this repo. The per
 - Public Glass classes: https://www.publicglass.org/classes
 - Public Glass rentals: https://www.publicglass.org/rentals
 - Corning Museum of Glass, annealing definition: https://allaboutglass.cmog.org/definition/annealing
-- Bullseye Glass, compatibility technical note: https://www.bullseyeglass.com/wp-content/uploads/2023/02/technotes_03.pdf
+- Bullseye Glass, compatibility technical note: https://www.bullseyeglass.com/technotes-3-compatibility-of-glass/

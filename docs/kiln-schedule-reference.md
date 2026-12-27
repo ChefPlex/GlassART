@@ -176,5 +176,5 @@ Add real schedules only after they are verified.
 ## References
 
 - Corning Museum of Glass, "Annealing": https://allaboutglass.cmog.org/definition/annealing
-- Bullseye Glass, "Compatibility of Glasses": https://www.bullseyeglass.com/wp-content/uploads/2023/02/technotes_03.pdf
+- Bullseye Glass, "Compatibility of Glasses": https://www.bullseyeglass.com/technotes-3-compatibility-of-glass/
 - Public Glass rentals: https://www.publicglass.org/rentals
